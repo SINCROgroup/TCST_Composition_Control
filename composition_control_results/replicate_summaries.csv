@@ -1,0 +1,136 @@
+group,scenario,controller,replicate,signal,phase,rise_time,nrmse,status
+ratio_tracking_sc,ratio_tracking,SC,Rep 1,Ratio,reference 1,0.0,0.6052502933345565,ok
+ratio_tracking_sc,ratio_tracking,SC,Rep 1,Ratio,reference 2,40.0,0.24518274335625054,ok
+ratio_tracking_sc,ratio_tracking,SC,Rep 1,OD,reference 1,0.0,0.07312631634177537,ok
+ratio_tracking_sc,ratio_tracking,SC,Rep 1,OD,reference 2,0.0,0.07886535614524151,ok
+ratio_tracking_sc,ratio_tracking,SC,Rep 2,Ratio,reference 1,20.0,0.14549499197418533,ok
+ratio_tracking_sc,ratio_tracking,SC,Rep 2,Ratio,reference 2,20.0,0.1800248710240427,ok
+ratio_tracking_sc,ratio_tracking,SC,Rep 2,OD,reference 1,0.0,0.10041613479894029,ok
+ratio_tracking_sc,ratio_tracking,SC,Rep 2,OD,reference 2,35.04716666666667,0.06511134737044394,ok
+ratio_tracking_sc,ratio_tracking,SC,Rep 3,Ratio,reference 1,20.0,0.18932305005621924,ok
+ratio_tracking_sc,ratio_tracking,SC,Rep 3,Ratio,reference 2,50.0,0.30677057153353793,ok
+ratio_tracking_sc,ratio_tracking,SC,Rep 3,OD,reference 1,0.0,0.0949908044443005,ok
+ratio_tracking_sc,ratio_tracking,SC,Rep 3,OD,reference 2,0.0,0.09742682179965202,ok
+ratio_tracking_dqn,ratio_tracking,DQN,Rep 1,Ratio,reference 1,10.0,0.07203888001232911,ok
+ratio_tracking_dqn,ratio_tracking,DQN,Rep 1,Ratio,reference 2,50.0,0.4843667259999512,ok
+ratio_tracking_dqn,ratio_tracking,DQN,Rep 1,OD,reference 1,0.0,0.07540312382752187,ok
+ratio_tracking_dqn,ratio_tracking,DQN,Rep 1,OD,reference 2,0.0,0.08794762702939667,ok
+ratio_tracking_dqn,ratio_tracking,DQN,Rep 2,Ratio,reference 1,10.0,0.14908623775644814,ok
+ratio_tracking_dqn,ratio_tracking,DQN,Rep 2,Ratio,reference 2,10.0,0.273912805640117,ok
+ratio_tracking_dqn,ratio_tracking,DQN,Rep 2,OD,reference 1,0.0,0.13362080013032132,ok
+ratio_tracking_dqn,ratio_tracking,DQN,Rep 2,OD,reference 2,0.0,0.07169722602195536,ok
+ratio_tracking_dqn,ratio_tracking,DQN,Rep 3,Ratio,reference 1,10.0,0.5007853708429214,ok
+ratio_tracking_dqn,ratio_tracking,DQN,Rep 3,Ratio,reference 2,30.0,0.3922427664298423,ok
+ratio_tracking_dqn,ratio_tracking,DQN,Rep 3,OD,reference 1,12.017833333333332,0.07366696559694533,ok
+ratio_tracking_dqn,ratio_tracking,DQN,Rep 3,OD,reference 2,44.071333333333335,0.23927258456235692,ok
+od_tracking_sc,od_tracking,SC,Rep 1,Ratio,reference 1,0.0,0.21497051189845043,ok
+od_tracking_sc,od_tracking,SC,Rep 1,Ratio,reference 2,50.0,0.11224070703987536,ok
+od_tracking_sc,od_tracking,SC,Rep 1,OD,reference 1,2.0023333333333335,0.0779227531839724,ok
+od_tracking_sc,od_tracking,SC,Rep 1,OD,reference 2,0.0,0.09323742957938973,ok
+od_tracking_sc,od_tracking,SC,Rep 2,Ratio,reference 1,20.0,0.3468156303351715,ok
+od_tracking_sc,od_tracking,SC,Rep 2,Ratio,reference 2,0.0,0.3214222398522499,ok
+od_tracking_sc,od_tracking,SC,Rep 2,OD,reference 1,11.015166666666666,0.06806063605967332,ok
+od_tracking_sc,od_tracking,SC,Rep 2,OD,reference 2,11.015166666666666,0.11427981106983907,ok
+od_tracking_sc,od_tracking,SC,Rep 3,Ratio,reference 1,30.0,1.110192843879038,ok
+od_tracking_sc,od_tracking,SC,Rep 3,Ratio,reference 2,20.0,1.3352956721900398,ok
+od_tracking_sc,od_tracking,SC,Rep 3,OD,reference 1,0.0,0.06279414750353109,ok
+od_tracking_sc,od_tracking,SC,Rep 3,OD,reference 2,11.013666666666666,0.1002859404868276,ok
+od_tracking_dqn,od_tracking,DQN,Rep 1,Ratio,reference 1,30.0,0.4457595046529981,ok
+od_tracking_dqn,od_tracking,DQN,Rep 1,Ratio,reference 2,30.0,0.23909523800432916,ok
+od_tracking_dqn,od_tracking,DQN,Rep 1,OD,reference 1,10.0115,0.06154870381818434,ok
+od_tracking_dqn,od_tracking,DQN,Rep 1,OD,reference 2,4.003999999999991,0.08174697139704473,ok
+od_tracking_dqn,od_tracking,DQN,Rep 2,Ratio,reference 1,0.0,0.11487440219514229,ok
+od_tracking_dqn,od_tracking,DQN,Rep 2,Ratio,reference 2,0.0,0.2303565900402848,ok
+od_tracking_dqn,od_tracking,DQN,Rep 2,OD,reference 1,0.0,0.08698239412279919,ok
+od_tracking_dqn,od_tracking,DQN,Rep 2,OD,reference 2,2.0021666666666675,0.07776924083428778,ok
+od_tracking_dqn,od_tracking,DQN,Rep 3,Ratio,reference 1,0.0,0.22686465605260664,ok
+od_tracking_dqn,od_tracking,DQN,Rep 3,Ratio,reference 2,50.0,0.13831112055437403,ok
+od_tracking_dqn,od_tracking,DQN,Rep 3,OD,reference 1,0.0,0.06689263034868527,ok
+od_tracking_dqn,od_tracking,DQN,Rep 3,OD,reference 2,2.002500000000005,0.06958254779821556,ok
+ratio_regulation_sc,ratio_regulation,SC,Rep 1,Ratio,full,130.0,0.2700596615905974,ok
+ratio_regulation_sc,ratio_regulation,SC,Rep 1,OD,full,3.0035000000000003,0.10329692970973098,ok
+ratio_regulation_sc,ratio_regulation,SC,Rep 2,Ratio,full,40.0,0.2162258648798547,ok
+ratio_regulation_sc,ratio_regulation,SC,Rep 2,OD,full,9.011166666666666,0.06494374673182662,ok
+ratio_regulation_sc,ratio_regulation,SC,Rep 3,Ratio,full,40.0,0.2667831986832412,ok
+ratio_regulation_sc,ratio_regulation,SC,Rep 3,OD,full,15.019666666666666,0.1389110938241292,ok
+ratio_regulation_dqn,ratio_regulation,DQN,Rep 1,Ratio,full,130.0,0.11887825370818247,ok
+ratio_regulation_dqn,ratio_regulation,DQN,Rep 1,OD,full,27.031999999999996,0.15175309832707742,ok
+ratio_regulation_dqn,ratio_regulation,DQN,Rep 2,Ratio,full,100.0,0.18152447308835537,ok
+ratio_regulation_dqn,ratio_regulation,DQN,Rep 2,OD,full,16.02,0.07617407633067638,ok
+ratio_regulation_dqn,ratio_regulation,DQN,Rep 3,Ratio,full,30.0,0.2219932866031706,ok
+ratio_regulation_dqn,ratio_regulation,DQN,Rep 3,OD,full,14.016166666666667,0.22659410163200291,ok
+robustness_sc,robustness,SC,Rep 1,Ratio,before,10.0,0.19869319811339625,ok
+robustness_sc,robustness,SC,Rep 1,Ratio,after,0.0,0.19147739749163895,ok
+robustness_sc,robustness,SC,Rep 1,OD,before,0.0,0.0907070218839855,ok
+robustness_sc,robustness,SC,Rep 1,OD,after,21.033000000000015,0.12434085382378836,ok
+robustness_sc,robustness,SC,Rep 2,Ratio,before,60.0,0.13626956192258624,ok
+robustness_sc,robustness,SC,Rep 2,Ratio,after,50.0,0.34635063156628987,ok
+robustness_sc,robustness,SC,Rep 2,OD,before,17.0215,0.12531385285292107,ok
+robustness_sc,robustness,SC,Rep 2,OD,after,0.0,0.1352511508935352,ok
+robustness_sc,robustness,SC,Rep 3,Ratio,before,50.0,0.06954217140474218,ok
+robustness_sc,robustness,SC,Rep 3,Ratio,after,0.0,0.13521946265942636,ok
+robustness_sc,robustness,SC,Rep 3,OD,before,14.017,0.12211075848358771,ok
+robustness_sc,robustness,SC,Rep 3,OD,after,2.0024999999999977,0.11285926964878704,ok
+robustness_dqn,robustness,DQN,Rep 1,Ratio,before,40.0,0.19000419816851213,ok
+robustness_dqn,robustness,DQN,Rep 1,Ratio,after,10.0,0.24343775298357836,ok
+robustness_dqn,robustness,DQN,Rep 1,OD,before,20.025166666666667,0.08643258659075584,ok
+robustness_dqn,robustness,DQN,Rep 1,OD,after,19.02333333333334,0.11844477175473757,ok
+robustness_dqn,robustness,DQN,Rep 2,Ratio,before,20.0,0.1745038272835807,ok
+robustness_dqn,robustness,DQN,Rep 2,Ratio,after,40.0,0.3115421247879787,ok
+robustness_dqn,robustness,DQN,Rep 2,OD,before,47.221000000000004,0.08604152189668922,ok
+robustness_dqn,robustness,DQN,Rep 2,OD,after,0.0,0.09600365817952217,ok
+robustness_dqn,robustness,DQN,Rep 3,Ratio,before,70.0,0.20999712811880022,ok
+robustness_dqn,robustness,DQN,Rep 3,Ratio,after,40.0,0.1120536050376713,ok
+robustness_dqn,robustness,DQN,Rep 3,OD,before,49.063,0.06723235384747474,ok
+robustness_dqn,robustness,DQN,Rep 3,OD,after,0.0,0.09085351180209328,ok
+chi_bio_od_regulation_dqn,chi_bio_od_regulation,DQN,Rep 1,OD,full,5.0,0.04597683970785627,ok
+chi_bio_od_regulation_dqn,chi_bio_od_regulation,DQN,Rep 2,OD,full,3.0,0.06693318869966297,ok
+chi_bio_od_regulation_dqn,chi_bio_od_regulation,DQN,Rep 3,OD,full,3.0,0.06043103096068009,ok
+chi_bio_od_regulation_mpc,chi_bio_od_regulation,MPC,Rep 1,OD,full,4.0,0.1296518842702433,ok
+chi_bio_od_regulation_mpc,chi_bio_od_regulation,MPC,Rep 2,OD,full,3.0,0.07952520481764763,ok
+chi_bio_od_regulation_mpc,chi_bio_od_regulation,MPC,Rep 3,OD,full,5.0,0.0701028930691097,ok
+chi_bio_od_regulation_pi,chi_bio_od_regulation,PI,Rep 1,OD,full,5.0,0.0749953253599815,ok
+chi_bio_od_regulation_pi,chi_bio_od_regulation,PI,Rep 2,OD,full,3.0,0.17353753347059742,ok
+chi_bio_od_regulation_pi,chi_bio_od_regulation,PI,Rep 3,OD,full,0.0,0.07704922418153885,ok
+temperature_before_dqn,temperature_before,DQN,Rep 1,OD,full,0.0,0.05949962828952574,ok
+temperature_before_dqn,temperature_before,DQN,Rep 2,OD,full,0.0,0.09790044919315881,ok
+temperature_before_dqn,temperature_before,DQN,Rep 3,OD,full,0.0,0.07757439154798068,ok
+temperature_before_mpc,temperature_before,MPC,Rep 1,OD,full,0.0,0.06569150202478903,ok
+temperature_before_mpc,temperature_before,MPC,Rep 2,OD,full,0.0,0.07623165874138811,ok
+temperature_before_mpc,temperature_before,MPC,Rep 3,OD,full,0.0,0.05896316671602664,ok
+temperature_before_pi,temperature_before,PI,Rep 1,OD,full,0.0,0.07173115224884664,ok
+temperature_before_pi,temperature_before,PI,Rep 2,OD,full,0.0,0.05634597123078606,ok
+temperature_before_pi,temperature_before,PI,Rep 3,OD,full,0.0,0.07506024731342852,ok
+temperature_after_dqn,temperature_after,DQN,Rep 1,OD,full,0.0,0.04574503467917249,ok
+temperature_after_dqn,temperature_after,DQN,Rep 2,OD,full,0.0,0.08203487151057884,ok
+temperature_after_dqn,temperature_after,DQN,Rep 3,OD,full,0.0,0.06219125080690639,ok
+temperature_after_mpc,temperature_after,MPC,Rep 1,OD,full,0.0,0.06410676016957188,ok
+temperature_after_mpc,temperature_after,MPC,Rep 2,OD,full,0.0,0.08378888800273696,ok
+temperature_after_mpc,temperature_after,MPC,Rep 3,OD,full,0.0,0.0426218363052461,ok
+temperature_after_pi,temperature_after,PI,Rep 1,OD,full,0.0,0.05832925385366893,ok
+temperature_after_pi,temperature_after,PI,Rep 2,OD,full,0.0,0.05780932278930554,ok
+temperature_after_pi,temperature_after,PI,Rep 3,OD,full,0.0,0.06441627422887491,ok
+ratio_tracking_sc,ratio_tracking,SC,Rep 1,Ratio,tracking average,20.0,0.4252165183454035,ok
+ratio_tracking_sc,ratio_tracking,SC,Rep 1,OD,tracking average,0.0,0.07599583624350845,ok
+ratio_tracking_sc,ratio_tracking,SC,Rep 2,Ratio,tracking average,20.0,0.162759931499114,ok
+ratio_tracking_sc,ratio_tracking,SC,Rep 2,OD,tracking average,17.523583333333335,0.08276374108469212,ok
+ratio_tracking_sc,ratio_tracking,SC,Rep 3,Ratio,tracking average,35.0,0.24804681079487859,ok
+ratio_tracking_sc,ratio_tracking,SC,Rep 3,OD,tracking average,0.0,0.09620881312197627,ok
+ratio_tracking_dqn,ratio_tracking,DQN,Rep 1,Ratio,tracking average,30.0,0.27820280300614014,ok
+ratio_tracking_dqn,ratio_tracking,DQN,Rep 1,OD,tracking average,0.0,0.08167537542845926,ok
+ratio_tracking_dqn,ratio_tracking,DQN,Rep 2,Ratio,tracking average,10.0,0.21149952169828257,ok
+ratio_tracking_dqn,ratio_tracking,DQN,Rep 2,OD,tracking average,0.0,0.10265901307613834,ok
+ratio_tracking_dqn,ratio_tracking,DQN,Rep 3,Ratio,tracking average,20.0,0.4465140686363819,ok
+ratio_tracking_dqn,ratio_tracking,DQN,Rep 3,OD,tracking average,28.044583333333335,0.15646977507965112,ok
+od_tracking_sc,od_tracking,SC,Rep 1,Ratio,tracking average,25.0,0.1636056094691629,ok
+od_tracking_sc,od_tracking,SC,Rep 1,OD,tracking average,1.0011666666666668,0.08558009138168107,ok
+od_tracking_sc,od_tracking,SC,Rep 2,Ratio,tracking average,10.0,0.3341189350937107,ok
+od_tracking_sc,od_tracking,SC,Rep 2,OD,tracking average,11.015166666666666,0.0911702235647562,ok
+od_tracking_sc,od_tracking,SC,Rep 3,Ratio,tracking average,25.0,1.222744258034539,ok
+od_tracking_sc,od_tracking,SC,Rep 3,OD,tracking average,5.506833333333333,0.08154004399517933,ok
+od_tracking_dqn,od_tracking,DQN,Rep 1,Ratio,tracking average,30.0,0.34242737132866363,ok
+od_tracking_dqn,od_tracking,DQN,Rep 1,OD,tracking average,7.007749999999995,0.07164783760761453,ok
+od_tracking_dqn,od_tracking,DQN,Rep 2,Ratio,tracking average,0.0,0.17261549611771354,ok
+od_tracking_dqn,od_tracking,DQN,Rep 2,OD,tracking average,1.0010833333333338,0.08237581747854349,ok
+od_tracking_dqn,od_tracking,DQN,Rep 3,Ratio,tracking average,25.0,0.18258788830349032,ok
+od_tracking_dqn,od_tracking,DQN,Rep 3,OD,tracking average,1.0012500000000024,0.06823758907345041,ok

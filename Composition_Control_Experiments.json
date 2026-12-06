@@ -1,0 +1,735 @@
+{
+  "data_dir": "Succesful_Experiments_Data",
+  "npy_data_dir": "Single-Pop-Plot/DATI-PY-Chi.Bio",
+  "max_time_minutes": 150,
+  "facs_step_rows": 10,
+  "facs_interval_minutes": 10,
+  "columns": {
+    "time": "exp_time",
+    "od": "od_measured",
+    "od_target": "od_setpoint",
+    "pump1": "pump_1_rate",
+    "pump1_fallback": "pump_4_rate",
+    "pump3": "pump_3_rate"
+  },
+  "plot": {
+    "figsize": [
+      8,
+      7
+    ],
+    "height_ratios": [
+      4,
+      4,
+      1,
+      1
+    ],
+    "colors": [
+      "blue",
+      "green",
+      "orange"
+    ],
+    "markers": [
+      "v",
+      "s",
+      "^"
+    ],
+    "limits": [
+      [
+        0,
+        3
+      ],
+      [
+        0.3,
+        1.25
+      ],
+      [
+        0,
+        0.02
+      ],
+      [
+        0,
+        0.02
+      ]
+    ]
+  },
+  "groups": [
+    {
+      "id": "ratio_tracking_sc",
+      "scenario": "ratio_tracking",
+      "before_after_analysis": false,
+      "title": "Ratio tracking SC",
+      "controller": "SC",
+      "rows": 150,
+      "ratio_reference": [
+        [
+          0,
+          1
+        ],
+        [
+          60,
+          0.6
+        ]
+      ],
+      "event_row": 60,
+      "replicates": [
+        {
+          "label": "Rep 1",
+          "segments": [
+            {
+              "file": "2024_06_04/2024-06-04 M0_data.csv"
+            }
+          ],
+          "facs": {
+            "file": "2024_06_04/2024-06-04_Fcs.csv"
+          }
+        },
+        {
+          "label": "Rep 2",
+          "segments": [
+            {
+              "file": "2024_06_06/2024-06-06 M0_data.csv"
+            }
+          ],
+          "facs": {
+            "file": "2024_06_06/2024-06-06_Fcs.csv"
+          }
+        },
+        {
+          "label": "Rep 3",
+          "segments": [
+            {
+              "file": "2024_06_07/2024-06-07 M0_data_1.csv",
+              "stop": 100
+            },
+            {
+              "file": "2024_06_07/2024-06-07 M0_data_2.csv",
+              "stop": 50,
+              "join_gap_minutes": 0
+            }
+          ],
+          "facs": {
+            "file": "2024_06_07/2024-06-07_Fcs.csv"
+          }
+        }
+      ],
+      "od_reference": 0.7
+    },
+    {
+      "id": "ratio_tracking_dqn",
+      "scenario": "ratio_tracking",
+      "before_after_analysis": false,
+      "title": "Ratio tracking DQN",
+      "controller": "DQN",
+      "rows": 150,
+      "ratio_reference": [
+        [
+          0,
+          1
+        ],
+        [
+          60,
+          0.6
+        ]
+      ],
+      "event_row": 60,
+      "replicates": [
+        {
+          "label": "Rep 1",
+          "segments": [
+            {
+              "file": "2024_10_03/2024-10-03 M0_data.csv"
+            }
+          ],
+          "facs": {
+            "file": "2024_10_03/2024-10-03_Fcs.csv"
+          }
+        },
+        {
+          "label": "Rep 2",
+          "segments": [
+            {
+              "file": "2024_10_08/2024-10-08 M0_data.csv"
+            }
+          ],
+          "facs": {
+            "file": "2024_10_08/2024-10-08_Fcs.csv"
+          }
+        },
+        {
+          "label": "Rep 3",
+          "segments": [
+            {
+              "file": "2024_10_10/2024-10-10 M0_data.csv"
+            }
+          ],
+          "facs": {
+            "file": "2024_10_10/2024-10-10_Fcs.csv"
+          }
+        }
+      ],
+      "od_reference": 0.7
+    },
+    {
+      "id": "od_tracking_sc",
+      "scenario": "od_tracking",
+      "before_after_analysis": false,
+      "title": "OD tracking SC",
+      "controller": "SC",
+      "rows": 150,
+      "ratio_reference": [
+        [
+          0,
+          1
+        ]
+      ],
+      "event_row": 60,
+      "replicates": [
+        {
+          "label": "Rep 1",
+          "segments": [
+            {
+              "file": "2024_06_19/2024-06-19 M0_data.csv"
+            }
+          ],
+          "facs": {
+            "file": "2024_06_19/2024-06-19_Fcs.csv"
+          }
+        },
+        {
+          "label": "Rep 2",
+          "segments": [
+            {
+              "file": "2024_06_21/2024-06-21 M0_data.csv"
+            }
+          ],
+          "facs": {
+            "file": "2024_06_21/2024-06-21_Fcs.csv"
+          }
+        },
+        {
+          "label": "Rep 3",
+          "segments": [
+            {
+              "file": "2024_06_20/2024-06-20 M0_data.csv"
+            }
+          ],
+          "facs": {
+            "file": "2024_06_20/2024-06-20_Fcs.csv"
+          }
+        }
+      ]
+    },
+    {
+      "id": "od_tracking_dqn",
+      "scenario": "od_tracking",
+      "before_after_analysis": false,
+      "title": "OD tracking DQN",
+      "controller": "DQN",
+      "rows": 150,
+      "ratio_reference": [
+        [
+          0,
+          1
+        ]
+      ],
+      "event_row": 60,
+      "replicates": [
+        {
+          "label": "Rep 1",
+          "segments": [
+            {
+              "file": "2024_10_18/2024-10-18 M0_data.csv"
+            }
+          ],
+          "facs": {
+            "file": "2024_10_18/2024-10-18_Fcs.csv"
+          }
+        },
+        {
+          "label": "Rep 2",
+          "segments": [
+            {
+              "file": "2024_10_22/2024-10-22 M0_data.csv",
+              "start": 10,
+              "stop": 160
+            }
+          ],
+          "facs": {
+            "file": "2024_10_22/2024-10-22_Fcs.csv",
+            "start": 1
+          }
+        },
+        {
+          "label": "Rep 3",
+          "segments": [
+            {
+              "file": "2024_10_23/2024-10-23 M0_data.csv"
+            }
+          ],
+          "facs": {
+            "file": "2024_10_23/2024-10-23_Fcs.csv"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ratio_regulation_sc",
+      "scenario": "ratio_regulation",
+      "before_after_analysis": false,
+      "title": "Ratio regulation SC",
+      "controller": "SC",
+      "rows": 150,
+      "ratio_reference": [
+        [
+          0,
+          0.6
+        ]
+      ],
+      "replicates": [
+        {
+          "label": "Rep 1",
+          "segments": [
+            {
+              "file": "2024_05_23/2024-05-23 M0_data.csv"
+            }
+          ],
+          "facs": {
+            "file": "2024_05_23/2024-05-23_Fcs.csv"
+          }
+        },
+        {
+          "label": "Rep 2",
+          "segments": [
+            {
+              "file": "2024_05_16/2024-05-16 M0_data.csv"
+            }
+          ],
+          "facs": {
+            "file": "2024_05_16/2024-05-16_Fcs.csv"
+          }
+        },
+        {
+          "label": "Rep 3",
+          "segments": [
+            {
+              "file": "2024_05_28/2024-05-28 M0_data.csv"
+            }
+          ],
+          "facs": {
+            "file": "2024_05_28/2024-05-28_Fcs.csv"
+          }
+        }
+      ],
+      "od_reference": 0.7
+    },
+    {
+      "id": "ratio_regulation_dqn",
+      "scenario": "ratio_regulation",
+      "before_after_analysis": false,
+      "title": "Ratio regulation DQN",
+      "controller": "DQN",
+      "rows": 150,
+      "ratio_reference": [
+        [
+          0,
+          0.6
+        ]
+      ],
+      "replicates": [
+        {
+          "label": "Rep 1",
+          "segments": [
+            {
+              "file": "2024_10_29/2024-10-29 M0_data.csv"
+            }
+          ],
+          "facs": {
+            "file": "2024_10_29/2024_10_29_Fcs.csv"
+          }
+        },
+        {
+          "label": "Rep 2",
+          "segments": [
+            {
+              "file": "2024_10_25/2024-10-25 M0_data.csv"
+            }
+          ],
+          "facs": {
+            "file": "2024_10_25/2024-10-25_Fcs.csv"
+          }
+        },
+        {
+          "label": "Rep 3",
+          "segments": [
+            {
+              "file": "2024_09_27/2024-09-27 M0_data.csv"
+            }
+          ],
+          "facs": {
+            "file": "2024_09_27/2024-09-27_Fcs.csv"
+          }
+        }
+      ],
+      "od_reference": 0.7
+    },
+    {
+      "id": "robustness_sc",
+      "scenario": "robustness",
+      "before_after_analysis": true,
+      "title": "Robustness SC",
+      "controller": "SC",
+      "rows": 200,
+      "ratio_reference": [
+        [
+          0,
+          1.5
+        ]
+      ],
+      "event_row": 100,
+      "replicates": [
+        {
+          "label": "Rep 1",
+          "segments": [
+            {
+              "file": "2024_07_09/2024-07-09 M0_data.csv"
+            }
+          ],
+          "facs": {
+            "file": "2024_07_09/2024-07-09_Fcs.csv"
+          }
+        },
+        {
+          "label": "Rep 2",
+          "segments": [
+            {
+              "file": "2024_10_24/2024-10-24 M0_data.csv"
+            }
+          ],
+          "facs": {
+            "file": "2024_10_24/2024-10-24_Fcs.csv"
+          }
+        },
+        {
+          "label": "Rep 3",
+          "segments": [
+            {
+              "file": "2024_07_25/2024-07-25 M0_data.csv"
+            }
+          ],
+          "facs": {
+            "file": "2024_07_25/2024-07-25_Fcs.csv"
+          }
+        }
+      ],
+      "od_reference": 0.7,
+      "max_time_minutes": 200
+    },
+    {
+      "id": "robustness_dqn",
+      "scenario": "robustness",
+      "before_after_analysis": true,
+      "title": "Robustness DQN",
+      "controller": "DQN",
+      "rows": 200,
+      "ratio_reference": [
+        [
+          0,
+          1.5
+        ]
+      ],
+      "event_row": 100,
+      "replicates": [
+        {
+          "label": "Rep 1",
+          "segments": [
+            {
+              "file": "2024_10_15/2024-10-15 M0_data.csv"
+            }
+          ],
+          "facs": {
+            "file": "2024_10_15/2024-10-15_Fcs.csv"
+          }
+        },
+        {
+          "label": "Rep 2",
+          "segments": [
+            {
+              "file": "2024_10_16/2024-10-16 M0_data.csv"
+            }
+          ],
+          "facs": {
+            "file": "2024_10_16/2024-10-16_Fcs.csv"
+          }
+        },
+        {
+          "label": "Rep 3",
+          "segments": [
+            {
+              "file": "2024_10_17/2024-10-17 M0_data.csv"
+            }
+          ],
+          "facs": {
+            "file": "2024_10_17/2024-10-17_Fcs.csv",
+            "sample_indices": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20
+            ]
+          }
+        }
+      ],
+      "od_reference": 0.7,
+      "max_time_minutes": 200
+    },
+    {
+      "id": "chi_bio_od_regulation_dqn",
+      "source": "npy_od",
+      "scenario": "chi_bio_od_regulation",
+      "title": "Chi.Bio OD regulation 0.5 DQN",
+      "controller": "DQN",
+      "od_reference": 0.5,
+      "replicates": [
+        {
+          "label": "Rep 1",
+          "od_file": "DQN_05_1_OD.npy",
+          "pump1_file": "DQN_05_1_P1.npy"
+        },
+        {
+          "label": "Rep 2",
+          "od_file": "DQN_05_2_OD.npy",
+          "pump1_file": "DQN_05_2_P1.npy"
+        },
+        {
+          "label": "Rep 3",
+          "od_file": "DQN_05_3_OD.npy",
+          "pump1_file": "DQN_05_3_P1.npy"
+        }
+      ]
+    },
+    {
+      "id": "chi_bio_od_regulation_mpc",
+      "source": "npy_od",
+      "scenario": "chi_bio_od_regulation",
+      "title": "Chi.Bio OD regulation 0.5 MPC",
+      "controller": "MPC",
+      "od_reference": 0.5,
+      "replicates": [
+        {
+          "label": "Rep 1",
+          "od_file": "MPC_05_1_OD.npy",
+          "pump1_file": "MPC_05_1_P1.npy"
+        },
+        {
+          "label": "Rep 2",
+          "od_file": "MPC_05_2_OD.npy",
+          "pump1_file": "MPC_05_2_P1.npy"
+        },
+        {
+          "label": "Rep 3",
+          "od_file": "MPC_05_3_OD.npy",
+          "pump1_file": "MPC_05_3_P1.npy"
+        }
+      ]
+    },
+    {
+      "id": "chi_bio_od_regulation_pi",
+      "source": "npy_od",
+      "scenario": "chi_bio_od_regulation",
+      "title": "Chi.Bio OD regulation 0.5 PI",
+      "controller": "PI",
+      "od_reference": 0.5,
+      "replicates": [
+        {
+          "label": "Rep 1",
+          "od_file": "PI_05_1_OD.npy",
+          "pump1_file": "PI_05_1_P1.npy"
+        },
+        {
+          "label": "Rep 2",
+          "od_file": "PI_05_2_OD.npy",
+          "pump1_file": "PI_05_2_P1.npy"
+        },
+        {
+          "label": "Rep 3",
+          "od_file": "PI_05_3_OD.npy",
+          "pump1_file": "PI_05_3_P1.npy"
+        }
+      ]
+    },
+    {
+      "id": "temperature_before_dqn",
+      "source": "npy_od",
+      "scenario": "temperature_before",
+      "title": "Temperature experiment before change - DQN",
+      "controller": "DQN",
+      "od_reference": 0.5,
+      "sample_stop": 29,
+      "replicates": [
+        {
+          "label": "Rep 1",
+          "od_file": "../Temperature/DQN_Temp_1_OD.npy",
+          "pump1_file": "../Temperature/DQN_Temp_1_P1.npy"
+        },
+        {
+          "label": "Rep 2",
+          "od_file": "../Temperature/DQN_Temp_2_OD.npy",
+          "pump1_file": "../Temperature/DQN_Temp_2_P1.npy"
+        },
+        {
+          "label": "Rep 3",
+          "od_file": "../Temperature/DQN_Temp_3_OD.npy",
+          "pump1_file": "../Temperature/DQN_Temp_3_P1.npy"
+        }
+      ]
+    },
+    {
+      "id": "temperature_before_mpc",
+      "source": "npy_od",
+      "scenario": "temperature_before",
+      "title": "Temperature experiment before change - MPC",
+      "controller": "MPC",
+      "od_reference": 0.5,
+      "sample_stop": 29,
+      "replicates": [
+        {
+          "label": "Rep 1",
+          "od_file": "../Temperature/MPC_Temp_1_OD.npy",
+          "pump1_file": "../Temperature/MPC_Temp_1_P1.npy"
+        },
+        {
+          "label": "Rep 2",
+          "od_file": "../Temperature/MPC_Temp_2_OD.npy",
+          "pump1_file": "../Temperature/MPC_Temp_2_P1.npy"
+        },
+        {
+          "label": "Rep 3",
+          "od_file": "../Temperature/MPC_Temp_3_OD.npy",
+          "pump1_file": "../Temperature/MPC_Temp_3_P1.npy"
+        }
+      ]
+    },
+    {
+      "id": "temperature_before_pi",
+      "source": "npy_od",
+      "scenario": "temperature_before",
+      "title": "Temperature experiment before change - PI",
+      "controller": "PI",
+      "od_reference": 0.5,
+      "sample_stop": 29,
+      "replicates": [
+        {
+          "label": "Rep 1",
+          "od_file": "../Temperature/PI_Temp_1_OD.npy",
+          "pump1_file": "../Temperature/PI_Temp_1_P1.npy"
+        },
+        {
+          "label": "Rep 2",
+          "od_file": "../Temperature/PI_Temp_2_OD.npy",
+          "pump1_file": "../Temperature/PI_Temp_2_P1.npy"
+        },
+        {
+          "label": "Rep 3",
+          "od_file": "../Temperature/PI_Temp_3_OD.npy",
+          "pump1_file": "../Temperature/PI_Temp_3_P1.npy"
+        }
+      ]
+    },
+    {
+      "id": "temperature_after_dqn",
+      "source": "npy_od",
+      "scenario": "temperature_after",
+      "title": "Temperature experiment after change - DQN",
+      "controller": "DQN",
+      "od_reference": 0.5,
+      "sample_start": 29,
+      "replicates": [
+        {
+          "label": "Rep 1",
+          "od_file": "../Temperature/DQN_Temp_1_OD.npy",
+          "pump1_file": "../Temperature/DQN_Temp_1_P1.npy"
+        },
+        {
+          "label": "Rep 2",
+          "od_file": "../Temperature/DQN_Temp_2_OD.npy",
+          "pump1_file": "../Temperature/DQN_Temp_2_P1.npy"
+        },
+        {
+          "label": "Rep 3",
+          "od_file": "../Temperature/DQN_Temp_3_OD.npy",
+          "pump1_file": "../Temperature/DQN_Temp_3_P1.npy"
+        }
+      ]
+    },
+    {
+      "id": "temperature_after_mpc",
+      "source": "npy_od",
+      "scenario": "temperature_after",
+      "title": "Temperature experiment after change - MPC",
+      "controller": "MPC",
+      "od_reference": 0.5,
+      "sample_start": 29,
+      "replicates": [
+        {
+          "label": "Rep 1",
+          "od_file": "../Temperature/MPC_Temp_1_OD.npy",
+          "pump1_file": "../Temperature/MPC_Temp_1_P1.npy"
+        },
+        {
+          "label": "Rep 2",
+          "od_file": "../Temperature/MPC_Temp_2_OD.npy",
+          "pump1_file": "../Temperature/MPC_Temp_2_P1.npy"
+        },
+        {
+          "label": "Rep 3",
+          "od_file": "../Temperature/MPC_Temp_3_OD.npy",
+          "pump1_file": "../Temperature/MPC_Temp_3_P1.npy"
+        }
+      ]
+    },
+    {
+      "id": "temperature_after_pi",
+      "source": "npy_od",
+      "scenario": "temperature_after",
+      "title": "Temperature experiment after change - PI",
+      "controller": "PI",
+      "od_reference": 0.5,
+      "sample_start": 29,
+      "replicates": [
+        {
+          "label": "Rep 1",
+          "od_file": "../Temperature/PI_Temp_1_OD.npy",
+          "pump1_file": "../Temperature/PI_Temp_1_P1.npy"
+        },
+        {
+          "label": "Rep 2",
+          "od_file": "../Temperature/PI_Temp_2_OD.npy",
+          "pump1_file": "../Temperature/PI_Temp_2_P1.npy"
+        },
+        {
+          "label": "Rep 3",
+          "od_file": "../Temperature/PI_Temp_3_OD.npy",
+          "pump1_file": "../Temperature/PI_Temp_3_P1.npy"
+        }
+      ]
+    }
+  ],
+  "facs_column": "R1_G/singlets/LugG Parent Percent",
+  "paired_replicates": {}
+}

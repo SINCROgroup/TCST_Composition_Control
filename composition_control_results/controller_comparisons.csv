@@ -1,0 +1,55 @@
+scenario,signal,phase,metric,controller_1,controller_2,n_1,n_2,n_pairs,t_statistic,p_value,test,status,mean_1,mean_2
+chi_bio_od_regulation,OD,full,rise_time,DQN,MPC,3,3,0,-0.3779644730092274,0.7250301847248612,Welch two-tailed t-test,ok,3.6666666666666665,4.0
+chi_bio_od_regulation,OD,full,nrmse,DQN,MPC,3,3,0,-1.811793309999457,0.1882255873224795,Welch two-tailed t-test,ok,0.05778035312273311,0.09309332738566688
+chi_bio_od_regulation,OD,full,rise_time,DQN,PI,3,3,0,0.6255432421712243,0.5787695488253206,Welch two-tailed t-test,ok,3.6666666666666665,2.6666666666666665
+chi_bio_od_regulation,OD,full,nrmse,DQN,PI,3,3,0,-1.5333689237474748,0.2567087620141137,Welch two-tailed t-test,ok,0.05778035312273311,0.10852736100403926
+chi_bio_od_regulation,OD,full,rise_time,MPC,PI,3,3,0,0.8528028654224418,0.46469536273825346,Welch two-tailed t-test,ok,4.0,2.6666666666666665
+chi_bio_od_regulation,OD,full,nrmse,MPC,PI,3,3,0,-0.41271858484391233,0.7061485335574563,Welch two-tailed t-test,ok,0.09309332738566688,0.10852736100403926
+od_tracking,OD,reference 1,rise_time,DQN,SC,3,3,0,-0.21071151786985393,0.84341352428007,Welch two-tailed t-test,ok,3.3371666666666666,4.339166666666666
+od_tracking,OD,reference 1,nrmse,DQN,SC,3,3,0,0.24830176101644993,0.8190606512369152,Welch two-tailed t-test,ok,0.07180790942988961,0.06959251224905894
+od_tracking,OD,reference 2,rise_time,DQN,SC,3,3,0,-1.252379566630865,0.3303061476798293,Welch two-tailed t-test,ok,2.6695555555555543,7.342944444444444
+od_tracking,OD,reference 2,nrmse,DQN,SC,3,3,0,-3.6713903709771305,0.031271735136030154,Welch two-tailed t-test,ok,0.07636625334318269,0.10260106037868548
+od_tracking,OD,tracking average,rise_time,DQN,SC,3,3,0,-0.8060658861579655,0.4706269612163571,Welch two-tailed t-test,ok,3.00336111111111,5.841055555555555
+od_tracking,OD,tracking average,nrmse,DQN,SC,3,3,0,-2.358017336039526,0.08820811219554431,Welch two-tailed t-test,ok,0.07408708138653614,0.0860967863138722
+od_tracking,Ratio,reference 1,rise_time,DQN,SC,3,3,0,-0.5000000000000001,0.6437180103165462,Welch two-tailed t-test,ok,10.0,16.666666666666668
+od_tracking,Ratio,reference 1,nrmse,DQN,SC,3,3,0,-0.9978081464386307,0.40562182340478403,Welch two-tailed t-test,ok,0.2624995209669157,0.5573263287042199
+od_tracking,Ratio,reference 2,rise_time,DQN,SC,3,3,0,0.16222142113076268,0.8789963875091061,Welch two-tailed t-test,ok,26.666666666666668,23.333333333333332
+od_tracking,Ratio,reference 2,nrmse,DQN,SC,3,3,0,-1.0211365503078749,0.4132797508262359,Welch two-tailed t-test,ok,0.202587649532996,0.5896528730273883
+od_tracking,Ratio,tracking average,rise_time,DQN,SC,3,3,0,-0.15811388300841905,0.8841941764546546,Welch two-tailed t-test,ok,18.333333333333332,20.0
+od_tracking,Ratio,tracking average,nrmse,DQN,SC,3,3,0,-1.0241219182439725,0.4085500727434876,Welch two-tailed t-test,ok,0.23254358524995586,0.5734896008658041
+ratio_regulation,OD,full,rise_time,DQN,SC,3,3,0,1.8784472093792517,0.13518574031956404,Welch two-tailed t-test,ok,19.022722222222217,9.011444444444445
+ratio_regulation,OD,full,nrmse,DQN,SC,3,3,0,1.0151344528491073,0.3867759442630176,Welch two-tailed t-test,ok,0.15150709209658555,0.1023839234218956
+ratio_regulation,Ratio,full,rise_time,DQN,SC,3,3,0,0.39528470752104755,0.7128100465469847,Welch two-tailed t-test,ok,86.66666666666667,70.0
+ratio_regulation,Ratio,full,nrmse,DQN,SC,3,3,0,-2.2165809237125793,0.10750709297116158,Welch two-tailed t-test,ok,0.17413200446656948,0.2510229083845644
+ratio_tracking,OD,reference 1,rise_time,DQN,SC,3,3,0,1.0000000000000002,0.42264973081037416,Welch two-tailed t-test,ok,4.005944444444444,0.0
+ratio_tracking,OD,reference 1,nrmse,DQN,SC,3,3,0,0.22058118390624817,0.8410557488202066,Welch two-tailed t-test,ok,0.09423029651826283,0.08951108519500539
+ratio_tracking,OD,reference 2,rise_time,DQN,SC,3,3,0,0.1602644942641596,0.880814091949888,Welch two-tailed t-test,ok,14.690444444444445,11.68238888888889
+ratio_tracking,OD,reference 2,nrmse,DQN,SC,3,3,0,0.9692217850866762,0.42955990245665315,Welch two-tailed t-test,ok,0.13297247920456964,0.08046784177177917
+ratio_tracking,OD,tracking average,rise_time,DQN,SC,3,3,0,0.318150644939478,0.7691627640734693,Welch two-tailed t-test,ok,9.348194444444445,5.841194444444445
+ratio_tracking,OD,tracking average,nrmse,DQN,SC,3,3,0,1.241180963490931,0.3268512052310179,Welch two-tailed t-test,ok,0.11360138786141623,0.08498946348339227
+ratio_tracking,Ratio,reference 1,rise_time,DQN,SC,3,3,0,-0.5000000000000001,0.6666666666666665,Welch two-tailed t-test,ok,10.0,13.333333333333334
+ratio_tracking,Ratio,reference 1,nrmse,DQN,SC,3,3,0,-0.36882166110428194,0.7311450051736477,Welch two-tailed t-test,ok,0.2406368295372329,0.31335611178832035
+ratio_tracking,Ratio,reference 2,rise_time,DQN,SC,3,3,0,-0.4588314677411233,0.6717372553305929,Welch two-tailed t-test,ok,30.0,36.666666666666664
+ratio_tracking,Ratio,reference 2,nrmse,DQN,SC,3,3,0,1.9634305058660622,0.13656181017284488,Welch two-tailed t-test,ok,0.3835074326899701,0.24399272863794372
+ratio_tracking,Ratio,tracking average,rise_time,DQN,SC,3,3,0,-0.6546536707079772,0.5491104389176917,Welch two-tailed t-test,ok,20.0,25.0
+ratio_tracking,Ratio,tracking average,nrmse,DQN,SC,3,3,0,0.3204181344468026,0.7648436821350729,Welch two-tailed t-test,ok,0.3120721311136015,0.278674420213132
+robustness,OD,after,rise_time,DQN,SC,3,3,0,-0.1449497951680538,0.8917813076816754,Welch two-tailed t-test,ok,6.341111111111114,7.678500000000004
+robustness,OD,after,nrmse,DQN,SC,3,3,0,-2.100642106591145,0.10839551999770465,Welch two-tailed t-test,ok,0.10176731391211767,0.12415042478870353
+robustness,OD,before,rise_time,DQN,SC,3,3,0,2.643218325394475,0.07387321441287828,Welch two-tailed t-test,ok,38.76972222222222,10.346166666666667
+robustness,OD,before,nrmse,DQN,SC,3,3,0,-2.577372777218458,0.0770851871913291,Welch two-tailed t-test,ok,0.07990215411163992,0.11271054440683143
+robustness,Ratio,after,rise_time,DQN,SC,3,3,0,0.6859943405700354,0.5381531947430974,Welch two-tailed t-test,ok,30.0,16.666666666666668
+robustness,Ratio,after,nrmse,DQN,SC,3,3,0,-0.023284353291761976,0.9825447033182475,Welch two-tailed t-test,ok,0.2223444942697428,0.22434916390578508
+robustness,Ratio,before,rise_time,DQN,SC,3,3,0,0.15811388300841908,0.8820464091712003,Welch two-tailed t-test,ok,43.333333333333336,40.0
+robustness,Ratio,before,nrmse,DQN,SC,3,3,0,1.4650566125825748,0.2647628022799128,Welch two-tailed t-test,ok,0.19150171785696435,0.1348349771469082
+temperature_after,OD,full,rise_time,DQN,MPC,3,3,0,,,Welch two-tailed t-test,ok,0.0,0.0
+temperature_after,OD,full,nrmse,DQN,MPC,3,3,0,-0.011485843336053002,0.9913939345241886,Welch two-tailed t-test,ok,0.0633237189988859,0.06350582815918497
+temperature_after,OD,full,rise_time,DQN,PI,3,3,0,,,Welch two-tailed t-test,ok,0.0,0.0
+temperature_after,OD,full,nrmse,DQN,PI,3,3,0,0.29324658562963685,0.7950994009038963,Welch two-tailed t-test,ok,0.0633237189988859,0.06018495029061646
+temperature_after,OD,full,rise_time,MPC,PI,3,3,0,,,Welch two-tailed t-test,ok,0.0,0.0
+temperature_after,OD,full,nrmse,MPC,PI,3,3,0,0.2750111463932305,0.8077369456436222,Welch two-tailed t-test,ok,0.06350582815918497,0.06018495029061646
+temperature_before,OD,full,rise_time,DQN,MPC,3,3,0,,,Welch two-tailed t-test,ok,0.0,0.0
+temperature_before,OD,full,nrmse,DQN,MPC,3,3,0,0.9331279372697598,0.4243022560006642,Welch two-tailed t-test,ok,0.07832482301022174,0.0669621091607346
+temperature_before,OD,full,rise_time,DQN,PI,3,3,0,,,Welch two-tailed t-test,ok,0.0,0.0
+temperature_before,OD,full,nrmse,DQN,PI,3,3,0,0.8489923758405183,0.45813353821336134,Welch two-tailed t-test,ok,0.07832482301022174,0.0677124569310204
+temperature_before,OD,full,rise_time,MPC,PI,3,3,0,,,Welch two-tailed t-test,ok,0.0,0.0
+temperature_before,OD,full,nrmse,MPC,PI,3,3,0,-0.09812324628986284,0.926638123594749,Welch two-tailed t-test,ok,0.0669621091607346,0.0677124569310204

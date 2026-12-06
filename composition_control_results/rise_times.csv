@@ -1,0 +1,112 @@
+group,scenario,controller,replicate,signal,phase,window_start,rise_time,steady_state,reference,status
+ratio_tracking_sc,ratio_tracking,SC,Rep 1,Ratio,reference 1,0.0,0.0,1.4166163180223394,1.0,ok
+ratio_tracking_sc,ratio_tracking,SC,Rep 1,Ratio,reference 2,60.0,40.0,0.5148927087820879,0.6,ok
+ratio_tracking_sc,ratio_tracking,SC,Rep 1,OD,reference 1,0.0,0.0,0.7011911238993341,0.7,ok
+ratio_tracking_sc,ratio_tracking,SC,Rep 1,OD,reference 2,60.07733333333333,0.0,0.73348063166556,0.7,ok
+ratio_tracking_sc,ratio_tracking,SC,Rep 2,Ratio,reference 1,0.0,20.0,1.1362818568142186,1.0,ok
+ratio_tracking_sc,ratio_tracking,SC,Rep 2,Ratio,reference 2,60.0,20.0,0.6027893765694069,0.6,ok
+ratio_tracking_sc,ratio_tracking,SC,Rep 2,OD,reference 1,0.0,0.0,0.7737177762973253,0.7,ok
+ratio_tracking_sc,ratio_tracking,SC,Rep 2,OD,reference 2,60.076833333333326,35.04716666666667,0.6852893731567274,0.7,ok
+ratio_tracking_sc,ratio_tracking,SC,Rep 3,Ratio,reference 1,0.0,20.0,1.1271276424836896,1.0,ok
+ratio_tracking_sc,ratio_tracking,SC,Rep 3,Ratio,reference 2,60.0,50.0,0.43428791081244905,0.6,ok
+ratio_tracking_sc,ratio_tracking,SC,Rep 3,OD,reference 1,0.0,0.0,0.7084862087468344,0.7,ok
+ratio_tracking_sc,ratio_tracking,SC,Rep 3,OD,reference 2,60.076,0.0,0.7214776727084946,0.7,ok
+ratio_tracking_dqn,ratio_tracking,DQN,Rep 1,Ratio,reference 1,0.0,10.0,0.948324387290269,1.0,ok
+ratio_tracking_dqn,ratio_tracking,DQN,Rep 1,Ratio,reference 2,60.0,50.0,0.3000206983084175,0.6,ok
+ratio_tracking_dqn,ratio_tracking,DQN,Rep 1,OD,reference 1,0.0,0.0,0.6778674209725389,0.7,ok
+ratio_tracking_dqn,ratio_tracking,DQN,Rep 1,OD,reference 2,60.076666666666675,0.0,0.6970852989306814,0.7,ok
+ratio_tracking_dqn,ratio_tracking,DQN,Rep 2,Ratio,reference 1,0.0,10.0,1.1531274017047124,1.0,ok
+ratio_tracking_dqn,ratio_tracking,DQN,Rep 2,Ratio,reference 2,60.0,10.0,0.5876309705651261,0.6,ok
+ratio_tracking_dqn,ratio_tracking,DQN,Rep 2,OD,reference 1,0.0,0.0,0.6435478441606851,0.7,ok
+ratio_tracking_dqn,ratio_tracking,DQN,Rep 2,OD,reference 2,61.676,0.0,0.6711292044610124,0.7,ok
+ratio_tracking_dqn,ratio_tracking,DQN,Rep 3,Ratio,reference 1,0.0,10.0,1.5603255955368602,1.0,ok
+ratio_tracking_dqn,ratio_tracking,DQN,Rep 3,Ratio,reference 2,60.0,30.0,0.6530300454788572,0.6,ok
+ratio_tracking_dqn,ratio_tracking,DQN,Rep 3,OD,reference 1,0.0,12.017833333333332,0.6622003089308783,0.7,ok
+ratio_tracking_dqn,ratio_tracking,DQN,Rep 3,OD,reference 2,60.086000000000006,44.071333333333335,0.8184798564874853,0.7,ok
+od_tracking_sc,od_tracking,SC,Rep 1,Ratio,reference 1,0.0,0.0,1.0673957174876478,1.0,ok
+od_tracking_sc,od_tracking,SC,Rep 1,Ratio,reference 2,60.0,50.0,1.1175790261431169,1.0,ok
+od_tracking_sc,od_tracking,SC,Rep 1,OD,reference 1,0.0,2.0023333333333335,0.6757125287473087,0.7,ok
+od_tracking_sc,od_tracking,SC,Rep 1,OD,reference 2,60.07816666666667,0.0,0.5474605947438347,0.55,ok
+od_tracking_sc,od_tracking,SC,Rep 2,Ratio,reference 1,0.0,20.0,1.3273754969396183,1.0,ok
+od_tracking_sc,od_tracking,SC,Rep 2,Ratio,reference 2,60.0,0.0,1.1591381343307041,1.0,ok
+od_tracking_sc,od_tracking,SC,Rep 2,OD,reference 1,0.0,11.015166666666666,0.7174886463057067,0.7,ok
+od_tracking_sc,od_tracking,SC,Rep 2,OD,reference 2,59.07983333333333,11.015166666666666,0.594438253164774,0.55,ok
+od_tracking_sc,od_tracking,SC,Rep 3,Ratio,reference 1,0.0,30.0,2.0797077396410795,1.0,ok
+od_tracking_sc,od_tracking,SC,Rep 3,Ratio,reference 2,60.0,20.0,2.375076995292646,1.0,ok
+od_tracking_sc,od_tracking,SC,Rep 3,OD,reference 1,0.0,0.0,0.6706332968003118,0.7,ok
+od_tracking_sc,od_tracking,SC,Rep 3,OD,reference 2,60.07833333333333,11.013666666666666,0.542411974944876,0.55,ok
+od_tracking_dqn,od_tracking,DQN,Rep 1,Ratio,reference 1,0.0,30.0,1.442028719035515,1.0,ok
+od_tracking_dqn,od_tracking,DQN,Rep 1,Ratio,reference 2,60.0,30.0,1.1838090068911802,1.0,ok
+od_tracking_dqn,od_tracking,DQN,Rep 1,OD,reference 1,0.0,10.0115,0.6839449583466333,0.7,ok
+od_tracking_dqn,od_tracking,DQN,Rep 1,OD,reference 2,59.07333333333334,4.003999999999991,0.5416782345253013,0.55,ok
+od_tracking_dqn,od_tracking,DQN,Rep 2,Ratio,reference 1,0.0,0.0,1.0871328933806967,1.0,ok
+od_tracking_dqn,od_tracking,DQN,Rep 2,Ratio,reference 2,60.0,0.0,0.869189987128204,1.0,ok
+od_tracking_dqn,od_tracking,DQN,Rep 2,OD,reference 1,0.0,0.0,0.6690548374767614,0.7,ok
+od_tracking_dqn,od_tracking,DQN,Rep 2,OD,reference 2,59.522,2.0021666666666675,0.5343101968901158,0.55,ok
+od_tracking_dqn,od_tracking,DQN,Rep 3,Ratio,reference 1,0.0,0.0,1.250842770936051,1.0,ok
+od_tracking_dqn,od_tracking,DQN,Rep 3,Ratio,reference 2,60.0,50.0,0.9556810370593958,1.0,ok
+od_tracking_dqn,od_tracking,DQN,Rep 3,OD,reference 1,0.0,0.0,0.7095011817554655,0.7,ok
+od_tracking_dqn,od_tracking,DQN,Rep 3,OD,reference 2,59.1795,2.002500000000005,0.5521220685718977,0.55,ok
+ratio_regulation_sc,ratio_regulation,SC,Rep 1,Ratio,full,0.0,130.0,0.4474097786255692,0.6,ok
+ratio_regulation_sc,ratio_regulation,SC,Rep 1,OD,full,0.0,3.0035000000000003,0.7097540232804315,0.7,ok
+ratio_regulation_sc,ratio_regulation,SC,Rep 2,Ratio,full,0.0,40.0,0.5307230356614866,0.6,ok
+ratio_regulation_sc,ratio_regulation,SC,Rep 2,OD,full,0.0,9.011166666666666,0.7151605567054907,0.7,ok
+ratio_regulation_sc,ratio_regulation,SC,Rep 3,Ratio,full,0.0,40.0,0.40987490309591185,0.6,ok
+ratio_regulation_sc,ratio_regulation,SC,Rep 3,OD,full,0.0,15.019666666666666,0.8000530575390867,0.7,ok
+ratio_regulation_dqn,ratio_regulation,DQN,Rep 1,Ratio,full,0.0,130.0,0.5430718614361524,0.6,ok
+ratio_regulation_dqn,ratio_regulation,DQN,Rep 1,OD,full,0.0,27.031999999999996,0.6297689834865595,0.7,ok
+ratio_regulation_dqn,ratio_regulation,DQN,Rep 2,Ratio,full,0.0,100.0,0.5389913598100151,0.6,ok
+ratio_regulation_dqn,ratio_regulation,DQN,Rep 2,OD,full,0.0,16.02,0.7414831315047904,0.7,ok
+ratio_regulation_dqn,ratio_regulation,DQN,Rep 3,Ratio,full,0.0,30.0,0.6734085349234249,0.6,ok
+ratio_regulation_dqn,ratio_regulation,DQN,Rep 3,OD,full,0.0,14.016166666666667,0.6417875387627674,0.7,ok
+robustness_sc,robustness,SC,Rep 1,Ratio,before,0.0,10.0,1.3207569234590388,1.5,ok
+robustness_sc,robustness,SC,Rep 1,Ratio,after,100.0,0.0,1.6597311934205456,1.5,ok
+robustness_sc,robustness,SC,Rep 1,OD,before,0.0,0.0,0.6243579451267419,0.7,ok
+robustness_sc,robustness,SC,Rep 1,OD,after,100.13783333333332,21.033000000000015,0.7323789398927223,0.7,ok
+robustness_sc,robustness,SC,Rep 2,Ratio,before,0.0,60.0,1.6326487296446104,1.5,ok
+robustness_sc,robustness,SC,Rep 2,Ratio,after,100.0,50.0,0.9406860893329558,1.5,ok
+robustness_sc,robustness,SC,Rep 2,OD,before,0.0,17.0215,0.6771959809877965,0.7,ok
+robustness_sc,robustness,SC,Rep 2,OD,after,100.18616666666667,0.0,0.6112365662221253,0.7,ok
+robustness_sc,robustness,SC,Rep 3,Ratio,before,0.0,50.0,1.4300761181860377,1.5,ok
+robustness_sc,robustness,SC,Rep 3,Ratio,after,100.0,0.0,1.5083862736840363,1.5,ok
+robustness_sc,robustness,SC,Rep 3,OD,before,0.0,14.017,0.6786998693694762,0.7,ok
+robustness_sc,robustness,SC,Rep 3,OD,after,100.12750000000001,2.0024999999999977,0.6573476978556145,0.7,ok
+robustness_dqn,robustness,DQN,Rep 1,Ratio,before,0.0,40.0,1.74635883854396,1.5,ok
+robustness_dqn,robustness,DQN,Rep 1,Ratio,after,100.0,10.0,1.5419158878247454,1.5,ok
+robustness_dqn,robustness,DQN,Rep 1,OD,before,0.0,20.025166666666667,0.6242626655923341,0.7,ok
+robustness_dqn,robustness,DQN,Rep 1,OD,after,100.132,19.02333333333334,0.6467953842444046,0.7,ok
+robustness_dqn,robustness,DQN,Rep 2,Ratio,before,0.0,20.0,1.6143610984527386,1.5,ok
+robustness_dqn,robustness,DQN,Rep 2,Ratio,after,100.0,40.0,1.112992336447051,1.5,ok
+robustness_dqn,robustness,DQN,Rep 2,OD,before,0.0,47.221000000000004,0.6551315673756641,0.7,ok
+robustness_dqn,robustness,DQN,Rep 2,OD,after,101.28933333333335,0.0,0.6795399281076048,0.7,ok
+robustness_dqn,robustness,DQN,Rep 3,Ratio,before,0.0,70.0,1.7734490848911257,1.5,ok
+robustness_dqn,robustness,DQN,Rep 3,Ratio,after,100.0,40.0,1.5363770026213768,1.5,ok
+robustness_dqn,robustness,DQN,Rep 3,OD,before,0.0,49.063,0.7272577628232912,0.7,ok
+robustness_dqn,robustness,DQN,Rep 3,OD,after,100.12833333333334,0.0,0.7405970703888319,0.7,ok
+chi_bio_od_regulation_dqn,chi_bio_od_regulation,DQN,Rep 1,OD,full,0.0,5.0,0.5078416029024218,0.5,ok
+chi_bio_od_regulation_dqn,chi_bio_od_regulation,DQN,Rep 2,OD,full,0.0,3.0,0.4926044506525077,0.5,ok
+chi_bio_od_regulation_dqn,chi_bio_od_regulation,DQN,Rep 3,OD,full,0.0,3.0,0.5095656915426979,0.5,ok
+chi_bio_od_regulation_mpc,chi_bio_od_regulation,MPC,Rep 1,OD,full,0.0,4.0,0.5507086680202951,0.5,ok
+chi_bio_od_regulation_mpc,chi_bio_od_regulation,MPC,Rep 2,OD,full,0.0,3.0,0.5248221198105989,0.5,ok
+chi_bio_od_regulation_mpc,chi_bio_od_regulation,MPC,Rep 3,OD,full,0.0,5.0,0.5220160052320943,0.5,ok
+chi_bio_od_regulation_pi,chi_bio_od_regulation,PI,Rep 1,OD,full,0.0,5.0,0.5249571965841774,0.5,ok
+chi_bio_od_regulation_pi,chi_bio_od_regulation,PI,Rep 2,OD,full,0.0,3.0,0.5589886063378097,0.5,ok
+chi_bio_od_regulation_pi,chi_bio_od_regulation,PI,Rep 3,OD,full,0.0,0.0,0.5199119675715674,0.5,ok
+temperature_before_dqn,temperature_before,DQN,Rep 1,OD,full,0.0,0.0,0.49586421854862384,0.5,ok
+temperature_before_dqn,temperature_before,DQN,Rep 2,OD,full,0.0,0.0,0.4929286137691286,0.5,ok
+temperature_before_dqn,temperature_before,DQN,Rep 3,OD,full,0.0,0.0,0.4807007021734229,0.5,ok
+temperature_before_mpc,temperature_before,MPC,Rep 1,OD,full,0.0,0.0,0.5152280438650622,0.5,ok
+temperature_before_mpc,temperature_before,MPC,Rep 2,OD,full,0.0,0.0,0.5316326400549556,0.5,ok
+temperature_before_mpc,temperature_before,MPC,Rep 3,OD,full,0.0,0.0,0.5037166920253762,0.5,ok
+temperature_before_pi,temperature_before,PI,Rep 1,OD,full,0.0,0.0,0.5183622028260294,0.5,ok
+temperature_before_pi,temperature_before,PI,Rep 2,OD,full,0.0,0.0,0.5129562053221617,0.5,ok
+temperature_before_pi,temperature_before,PI,Rep 3,OD,full,0.0,0.0,0.5066207117395413,0.5,ok
+temperature_after_dqn,temperature_after,DQN,Rep 1,OD,full,0.0,0.0,0.4990883225686093,0.5,ok
+temperature_after_dqn,temperature_after,DQN,Rep 2,OD,full,0.0,0.0,0.4742780337760027,0.5,ok
+temperature_after_dqn,temperature_after,DQN,Rep 3,OD,full,0.0,0.0,0.47657299108221984,0.5,ok
+temperature_after_mpc,temperature_after,MPC,Rep 1,OD,full,0.0,0.0,0.4952696144692175,0.5,ok
+temperature_after_mpc,temperature_after,MPC,Rep 2,OD,full,0.0,0.0,0.5036434496934398,0.5,ok
+temperature_after_mpc,temperature_after,MPC,Rep 3,OD,full,0.0,0.0,0.5027693820860941,0.5,ok
+temperature_after_pi,temperature_after,PI,Rep 1,OD,full,0.0,0.0,0.4993086267021895,0.5,ok
+temperature_after_pi,temperature_after,PI,Rep 2,OD,full,0.0,0.0,0.4937429355669746,0.5,ok
+temperature_after_pi,temperature_after,PI,Rep 3,OD,full,0.0,0.0,0.5006364639096519,0.5,ok
