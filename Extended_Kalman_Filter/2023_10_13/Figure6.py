@@ -39,7 +39,7 @@ def ChiBio2(x,value,parameter,dt=0.1):
     return x
 
 
-data_r1 ="/2023-10-13 M0_data_recovery"
+data_r1 ="/2023-10-13 M0_data.csv"
 
 lugagne_percentage = np.array([55, 53.0, 53.3, 53.5, 53.5, 52.0, 50.4, 46, 40, 36.6])/100
 collins_percentage = 1- lugagne_percentage
