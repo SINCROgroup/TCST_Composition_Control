@@ -135,7 +135,7 @@ for i in range(int(N)-1):
     #Measure
     x = ChiBio2(x0,value,parameter,dt)
     measure_fake = x[0] +x[1]
-    measure = OD_measure[i] 
+    measure = OD_measure[i+1] 
     OD_0 = measure
     x_tot1.append(x[0])
     x_tot2.append(x[1])

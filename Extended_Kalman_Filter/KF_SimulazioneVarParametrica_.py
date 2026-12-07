@@ -66,7 +66,7 @@ def Bang_SC(x1,x2,rd,ODd):
 def run_simulation(mu1_sim, mu2_sim, mu1_kf, mu2_kf,con,p1,p2):
 
     # ---- PARAMETRI ----
-    x0 = [0.5,0.3]
+    x0 = [0.4,0.2]
     x_20 = 0.70
     tau = 0.2149
     ref = 1
@@ -83,7 +83,7 @@ def run_simulation(mu1_sim, mu2_sim, mu1_kf, mu2_kf,con,p1,p2):
     R = np.eye(1)*5.12
     P = np.eye(2)*0.07
 
-    x0_stima = x0.copy()
+    x0_stima = [0.5,0.3]
 
     x_tot1=[x0[0]]; x_tot2=[x0[1]]
     x_stima_tot1=[x0_stima[0]*(1+0.1)]; x_stima_tot2=[x0_stima[1]*(1+0.1)]
