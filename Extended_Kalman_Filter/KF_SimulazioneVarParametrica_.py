@@ -86,7 +86,7 @@ def run_simulation(mu1_sim, mu2_sim, mu1_kf, mu2_kf,con,p1,p2):
     x0_stima = [0.5,0.3]
 
     x_tot1=[x0[0]]; x_tot2=[x0[1]]
-    x_stima_tot1=[x0_stima[0]*(1+0.1)]; x_stima_tot2=[x0_stima[1]*(1+0.1)]
+    x_stima_tot1=[x0_stima[0]]; x_stima_tot2=[x0_stima[1]]
     ratio=[x0[1]/x0[0]]
 
     for i in range(int(N/dt)):
