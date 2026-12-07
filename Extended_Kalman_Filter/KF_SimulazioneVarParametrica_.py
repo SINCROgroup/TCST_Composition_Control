@@ -66,7 +66,7 @@ def Bang_SC(x1,x2,rd,ODd):
 def run_simulation(mu1_sim, mu2_sim, mu1_kf, mu2_kf,con,p1,p2):
 
     # ---- PARAMETRI ----
-    x0 = [0.4,0.2]
+    x0 = [0.5,0.3]
     x_20 = 0.70
     tau = 0.2149
     ref = 1
@@ -232,12 +232,14 @@ for p1 in perc:
         p2= 0.05
     else:
         p2= p1    
-    mu1_sim = np.random.uniform(mu1_nom*(1-p1),mu1_nom*(1+p1))
-    mu2_sim = np.random.uniform(mu2_nom*(1-p2),mu2_nom*(1+p2))
+    
 
     err1_list, err2_list, err_tot_list, ise_list, itae_list = [], [], [], [], []
 
     for k in range(N_RUNS):
+        mu1_sim = np.random.uniform(mu1_nom*(1-p1),mu1_nom*(1+p1))
+        mu2_sim = np.random.uniform(mu2_nom*(1-p2),mu2_nom*(1+p2))
+
         con = (k == 0)
         err1,err2,err_tot,ise,itae = run_simulation(
             mu1_sim, mu2_sim, mu1_nom, mu2_nom, con, p1, p2

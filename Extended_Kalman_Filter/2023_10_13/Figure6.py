@@ -163,7 +163,7 @@ for i in range(int(N)-1):
     if x0_stima[1]<0:
         x0_stima[1] = 0 
     
-    y = measure - np.dot(H, x_stima)
+    y = measure - np.dot(H, x0_stima)
     S = R + np.dot(np.dot(H,P),H.T)
     K =np.dot( np.dot(P, H.T),  np.linalg.inv(S))
     Kalman_Gain.append(K)
